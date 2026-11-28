@@ -1,0 +1,445 @@
+/* Buy Now Customizer controls. */
+
+.customize-control-tfdc_button_design,
+.customize-control-tfdc_segmented,
+.customize-control-tfdc_toggle {
+	--tfdc-cz-line: #dcdcde;
+	--tfdc-cz-muted: #757575;
+	--tfdc-cz-accent: var(--wp-admin-theme-color, #2271b1);
+}
+
+/* Groups */
+.tfdc-cz-group {
+	padding: 16px 0;
+	border-top: 1px solid #e0e0e0;
+}
+
+.tfdc-cz-group:first-of-type {
+	padding-top: 4px;
+	border-top: 0;
+}
+
+.tfdc-cz-label {
+	display: block;
+	margin-bottom: 10px;
+	color: #1e1e1e;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.tfdc-cz-label--unit {
+	display: flex;
+	justify-content: space-between;
+}
+
+.tfdc-cz-label__unit {
+	color: var(--tfdc-cz-muted);
+	font-size: 11px;
+	font-weight: 400;
+}
+
+.tfdc-cz-label--plain {
+	margin: 0;
+	font-weight: 400;
+}
+
+/* Presets */
+.tfdc-cz-presets {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 8px;
+}
+
+.tfdc-cz-preset {
+	--tfdc-preset: #6f43df;
+	height: 34px;
+	padding: 0 6px;
+	border: 1.5px solid var(--tfdc-preset);
+	background: var(--tfdc-preset);
+	color: #fff;
+	font-size: 12px;
+	font-weight: 600;
+	white-space: nowrap;
+	cursor: pointer;
+	transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.tfdc-cz-preset[data-preset^="outline"] {
+	background: #fff;
+	color: var(--tfdc-preset);
+}
+
+.tfdc-cz-preset[data-preset$="square"] {
+	border-radius: 0;
+}
+
+.tfdc-cz-preset[data-preset$="soft"] {
+	border-radius: 6px;
+}
+
+.tfdc-cz-preset[data-preset$="round"] {
+	border-radius: 999px;
+}
+
+.tfdc-cz-preset:hover {
+	transform: translateY(-1px);
+}
+
+.tfdc-cz-preset:focus-visible,
+.tfdc-cz-preset[aria-pressed="true"] {
+	outline: 0;
+	box-shadow: 0 0 0 2px #fff, 0 0 0 4px var(--tfdc-cz-accent);
+}
+
+/* Colors */
+.tfdc-cz-row {
+	display: grid;
+	grid-template-columns: 1fr 26px 44px 44px;
+	align-items: center;
+	gap: 8px;
+}
+
+.tfdc-cz-row--head .tfdc-cz-label {
+	grid-column: 1 / 3;
+	margin: 0;
+}
+
+.tfdc-cz-colhead {
+	color: var(--tfdc-cz-muted);
+	font-size: 9px;
+	letter-spacing: 0.04em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+.tfdc-cz-colors {
+	margin-top: 10px;
+}
+
+.tfdc-cz-reset {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 26px;
+	height: 26px;
+	padding: 0;
+	border: 1px solid var(--tfdc-cz-line);
+	border-radius: 4px;
+	background: #fff;
+	color: var(--tfdc-cz-muted);
+	cursor: pointer;
+}
+
+.tfdc-cz-reset:hover,
+.tfdc-cz-reset:focus-visible {
+	border-color: var(--tfdc-cz-accent);
+	color: var(--tfdc-cz-accent);
+}
+
+.tfdc-cz-swatch {
+	position: relative;
+	width: 28px;
+	height: 28px;
+	border: 1px solid rgba(0, 0, 0, 0.16);
+	border-radius: 50%;
+	box-shadow: inset 0 0 0 2px #fff;
+	justify-self: center;
+	cursor: pointer;
+}
+
+.tfdc-cz-swatch.is-empty {
+	background:
+		repeating-conic-gradient(#e0e0e0 0 25%, #fff 0 50%) 50% / 8px 8px;
+}
+
+.tfdc-cz-swatch:focus-within {
+	box-shadow: inset 0 0 0 2px #fff, 0 0 0 2px var(--tfdc-cz-accent);
+}
+
+.tfdc-cz-swatch input {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	opacity: 0;
+	cursor: pointer;
+}
+
+/* Joined number and select boxes with captions underneath */
+.tfdc-cz-boxes {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.tfdc-cz-box {
+	position: relative;
+	display: flex;
+	min-width: 0;
+	flex-direction: column;
+}
+
+.tfdc-cz-box + .tfdc-cz-box {
+	margin-left: -1px;
+}
+
+.tfdc-cz-box input,
+.tfdc-cz-box select {
+	width: 100%;
+	min-width: 0;
+	height: 38px;
+	min-height: 38px;
+	margin: 0;
+	padding: 0 26px 0 10px;
+	border: 1px solid var(--tfdc-cz-line);
+	border-radius: 0;
+	background-color: #fff;
+	box-shadow: none;
+	font-size: 13px;
+}
+
+.tfdc-cz-box select {
+	padding-right: 24px;
+}
+
+.tfdc-cz-boxes .tfdc-cz-box:first-child input,
+.tfdc-cz-boxes .tfdc-cz-box:first-child select {
+	border-radius: 4px 0 0 4px;
+}
+
+.tfdc-cz-boxes .tfdc-cz-box:last-child input,
+.tfdc-cz-boxes .tfdc-cz-box:last-child select {
+	border-radius: 0 4px 4px 0;
+}
+
+.tfdc-cz-box--wide input {
+	margin-top: 10px;
+	padding-right: 10px;
+	border-radius: 4px;
+}
+
+.tfdc-cz-box input:focus,
+.tfdc-cz-box select:focus {
+	position: relative;
+	z-index: 1;
+	border-color: var(--tfdc-cz-accent);
+	box-shadow: 0 0 0 1px var(--tfdc-cz-accent);
+}
+
+.tfdc-cz-box input::-webkit-outer-spin-button,
+.tfdc-cz-box input::-webkit-inner-spin-button {
+	margin: 0;
+	-webkit-appearance: none;
+}
+
+.tfdc-cz-box input[type="number"] {
+	-moz-appearance: textfield;
+}
+
+.tfdc-cz-box__unit {
+	position: absolute;
+	z-index: 2;
+	top: 0;
+	right: 9px;
+	color: var(--tfdc-cz-muted);
+	font-size: 11px;
+	line-height: 38px;
+	pointer-events: none;
+}
+
+.tfdc-cz-box__cap {
+	margin-top: 5px;
+	color: var(--tfdc-cz-muted);
+	font-size: 10px;
+	letter-spacing: 0.04em;
+	text-align: center;
+	text-transform: uppercase;
+}
+
+/* Single box */
+.tfdc-cz-box--single {
+	max-width: 120px;
+}
+
+.tfdc-cz-box--single input {
+	border-radius: 4px;
+}
+
+/* Four joined boxes with a link button, clockwise from the top */
+.tfdc-cz-sides {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr)) 40px;
+	align-items: start;
+}
+
+.tfdc-cz-sides .tfdc-cz-box {
+	margin-left: -1px;
+}
+
+.tfdc-cz-sides .tfdc-cz-box:first-child {
+	margin-left: 0;
+}
+
+.tfdc-cz-sides .tfdc-cz-box input {
+	padding: 0 4px;
+	text-align: center;
+}
+
+.tfdc-cz-sides .tfdc-cz-box:first-child input {
+	border-radius: 4px 0 0 4px;
+}
+
+.tfdc-cz-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	height: 38px;
+	margin-left: -1px;
+	padding: 0;
+	border: 1px solid var(--tfdc-cz-line);
+	border-radius: 0 4px 4px 0;
+	background: #fff;
+	color: var(--tfdc-cz-muted);
+	cursor: pointer;
+}
+
+.tfdc-cz-link[aria-pressed="true"] {
+	background: #f0f0f1;
+	color: #1e1e1e;
+}
+
+.tfdc-cz-link[aria-pressed="true"] .tfdc-cz-link__cut {
+	display: none;
+}
+
+.tfdc-cz-link:hover,
+.tfdc-cz-link:focus-visible {
+	position: relative;
+	z-index: 1;
+	border-color: var(--tfdc-cz-accent);
+	color: var(--tfdc-cz-accent);
+}
+
+/* Segmented choice */
+.tfdc-cz-segmented {
+	display: flex;
+	overflow: hidden;
+	border: 1px solid var(--tfdc-cz-line);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.tfdc-cz-segmented__item {
+	flex: 1 1 0;
+	min-width: 0;
+	height: 34px;
+	padding: 0 6px;
+	border: 0;
+	border-left: 1px solid var(--tfdc-cz-line);
+	background: none;
+	color: #1e1e1e;
+	font-size: 12px;
+	cursor: pointer;
+}
+
+.tfdc-cz-segmented__item:first-child {
+	border-left: 0;
+}
+
+.tfdc-cz-segmented__item:hover {
+	background: #f6f7f7;
+}
+
+.tfdc-cz-segmented__item:focus-visible {
+	position: relative;
+	outline: 2px solid var(--tfdc-cz-accent);
+	outline-offset: -2px;
+}
+
+.tfdc-cz-segmented__item[aria-checked="true"] {
+	background: var(--tfdc-cz-accent);
+	color: #fff;
+	font-weight: 600;
+}
+
+.customize-control-tfdc_segmented .customize-control-description {
+	margin-top: 6px;
+}
+
+/* Switch */
+.tfdc-cz-toggle {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.tfdc-cz-toggle__label {
+	color: #1e1e1e;
+	font-size: 13px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.tfdc-cz-toggle__desc {
+	display: block;
+	margin-top: 3px;
+	color: var(--tfdc-cz-muted);
+	font-size: 12px;
+	font-weight: 400;
+}
+
+.tfdc-cz-toggle__input[type="checkbox"] {
+	position: relative;
+	flex: 0 0 auto;
+	width: 36px;
+	height: 20px;
+	margin: 0;
+	border: 0;
+	border-radius: 10px;
+	background: #949494;
+	box-shadow: none;
+	transition: background 0.15s ease;
+	-webkit-appearance: none;
+	appearance: none;
+	cursor: pointer;
+}
+
+.tfdc-cz-toggle__input[type="checkbox"]::before {
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 14px;
+	height: 14px;
+	margin: 0;
+	border-radius: 50%;
+	background: #fff;
+	content: "";
+	transition: transform 0.15s ease;
+}
+
+.tfdc-cz-toggle__input[type="checkbox"]:checked {
+	background: var(--tfdc-cz-accent);
+}
+
+.tfdc-cz-toggle__input[type="checkbox"]:checked::before {
+	/* Replace the WordPress checkmark with the knob. */
+	content: "";
+	float: none;
+	width: 14px;
+	height: 14px;
+	margin: 0;
+	transform: translateX(16px);
+}
+
+.tfdc-cz-toggle__input[type="checkbox"]:focus-visible {
+	outline: 2px solid var(--tfdc-cz-accent);
+	outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.tfdc-cz-preset,
+	.tfdc-cz-toggle__input[type="checkbox"],
+	.tfdc-cz-toggle__input[type="checkbox"]::before {
+		transition: none;
+	}
+}

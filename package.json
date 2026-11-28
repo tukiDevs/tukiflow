@@ -1,0 +1,17 @@
+{
+	"name": "tukiflow-direct-checkout-woocommerce",
+	"version": "1.4.2",
+	"description": "TukiFlow Direct Checkout for WooCommerce",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build:admin": "wp-scripts build src/admin/index.js --output-path=assets/admin",
+		"build": "npm run build:admin",
+		"make-pot": "wp i18n make-pot . languages/tukiflow-direct-checkout-woocommerce.pot --exclude=node_modules,vendor,src,docs,.agents,.claude --quiet"
+	},
+	"devDependencies": {
+		"@fontsource-variable/manrope": "^5.3.0",
+		"@wordpress/scripts": "^30.27.0",
+		"ajv": "^8.20.0"
+	}
+}

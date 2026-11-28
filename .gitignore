@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+._*
+
+# Editor / IDE
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+nbproject/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+debug.log
+error_log
+
+# Environment
+.env
+.env.*
+
+# Build / dist packages
+/dist/
+*.zip
+*.tar.gz
+
+# Testing & linting caches
+.phpcs.cache
+.phpunit.result.cache
+.eslintcache
+coverage/
+
+# Misc
+*.sql
+*.bak
+*.orig
+
+# Local-only AI and project docs
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
+skills-lock.json
+docs/

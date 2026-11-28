@@ -1,0 +1,318 @@
+/* Product and coupon search, kept from the 1.2 admin. */
+.tukiflow-search-wrap {
+	position: relative;
+	margin-bottom: 16px;
+}
+
+.tukiflow-search {
+	height: 38px;
+	display: flex;
+	align-items: center;
+	box-sizing: border-box;
+	padding: 0 10px;
+	border: 1px solid var(--tfdc-border);
+	border-radius: var(--tf-radius-control);
+	background: #fff;
+	transition:
+		border-color 0.15s,
+		box-shadow 0.15s;
+}
+
+.tukiflow-search:focus-within {
+	border-color: var(--tfdc-accent);
+	box-shadow: 0 0 0 1px var(--tfdc-accent);
+}
+
+.tukiflow-search span {
+	margin-right: 8px;
+	color: var(--tfdc-muted);
+	font-size: 16px;
+	line-height: 1;
+}
+
+.tukiflow-search input {
+	height: 36px;
+	min-height: 0;
+	padding: 0;
+	border: 0;
+	border-radius: 0;
+}
+
+.tukiflow-search input:focus {
+	border: 0;
+	box-shadow: none;
+	outline: none;
+}
+
+.tukiflow-search button {
+	width: 28px;
+	height: 28px;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 0;
+	border-radius: var(--tf-radius-control);
+	background: transparent;
+	color: var(--tfdc-muted);
+	cursor: pointer;
+	font-family: inherit;
+	font-size: 20px;
+	line-height: 1;
+}
+
+.tukiflow-search button:not(:disabled):hover {
+	background: #f8f8fa;
+	color: var(--tfdc-text);
+}
+
+.tukiflow-product-results {
+	position: absolute;
+	top: calc(100% + 6px);
+	right: 0;
+	left: 0;
+	z-index: 100;
+	max-height: 220px;
+	overflow-y: auto;
+	padding: 4px;
+	border: 1px solid var(--tfdc-border);
+	border-radius: var(--tfdc-radius);
+	background: #fff;
+	box-shadow: 0 12px 28px rgba(30, 34, 39, 0.14);
+}
+
+.tukiflow-product-results--fixed {
+	position: fixed;
+	top: auto;
+	right: auto;
+	left: auto;
+}
+
+.tukiflow-product-results button {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	padding: 8px 10px;
+	border: 0;
+	border-radius: var(--tf-radius-control);
+	background: transparent;
+	color: var(--tfdc-text);
+	cursor: pointer;
+	font-family: inherit;
+	font-size: 13px;
+	line-height: 1.4;
+	text-align: left;
+}
+
+.tukiflow-product-result-thumb,
+.tukiflow-product-thumb,
+.tukiflow-coupon-result-badge,
+.tukiflow-coupon-badge {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	flex: 0 0 auto;
+	border: 1px solid var(--tfdc-border);
+	border-radius: var(--tf-radius-control);
+	background: #f8f8fa;
+	color: var(--tfdc-muted);
+	font-weight: 600;
+}
+
+.tukiflow-product-result-thumb {
+	width: 30px;
+	height: 30px;
+	font-size: 12px;
+}
+
+.tukiflow-coupon-result-badge {
+	width: 30px;
+	height: 30px;
+	color: var(--tfdc-accent);
+	font-size: 13px;
+}
+
+.tukiflow-product-result-thumb img,
+.tukiflow-product-thumb img {
+	width: 100%;
+	height: 100%;
+	display: block;
+	object-fit: cover;
+}
+
+.tukiflow-product-results button:hover {
+	background: #f8f8fa;
+	color: var(--tfdc-text);
+}
+
+.tukiflow-selected-products {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+/* One card per product, the same as in the page editor box. */
+.tukiflow-selected-product {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	padding: 12px;
+	border: 1px solid var(--tf-line);
+	border-radius: var(--tf-radius);
+	background: var(--tfdc-surface);
+}
+
+.tukiflow-product-thumb {
+	width: 48px;
+	height: 48px;
+	font-size: 15px;
+}
+
+.tukiflow-coupon-badge {
+	width: 42px;
+	height: 42px;
+	color: var(--tfdc-accent);
+	font-size: 16px;
+}
+
+.tukiflow-selected-coupon {
+	min-height: 42px;
+}
+
+.tukiflow-coupon-details {
+	color: var(--tfdc-muted);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.4;
+}
+
+.tukiflow-product-info {
+	flex: 1;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.tukiflow-product-result-info {
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	text-align: left;
+}
+
+.tukiflow-product-result-name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tukiflow-product-name {
+	overflow: hidden;
+	color: var(--tfdc-text);
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.tukiflow-product-price {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--tfdc-muted);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.3;
+}
+
+.tukiflow-product-price del {
+	opacity: 0.7;
+}
+
+.tukiflow-product-price ins {
+	color: #0f766e;
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.tukiflow-product-id {
+	color: var(--tfdc-muted);
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 1.3;
+}
+
+.tukiflow-product-actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-end;
+	gap: 12px;
+	flex-shrink: 0;
+}
+
+.tukiflow-product-qty {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.tukiflow-product-qty label {
+	margin: 0;
+	color: var(--tf-text);
+	font-size: 12px;
+	font-weight: 600;
+	line-height: 1.4;
+}
+
+.tukiflow-product-qty input,
+.tukiflow-product-qty select {
+	width: 72px;
+	min-height: 38px;
+	padding: 0 10px;
+	border: 1px solid #8c8f94;
+	border-radius: var(--tf-radius-control);
+	background-color: #fff;
+	color: var(--tfdc-text);
+	font-family: inherit;
+	font-size: 14px;
+}
+
+.tukiflow-product-variation select {
+	width: 180px;
+	max-width: 100%;
+	padding-right: 28px;
+}
+
+.tukiflow-product-qty input:focus,
+.tukiflow-product-qty select:focus {
+	border-color: var(--tfdc-accent);
+	box-shadow: 0 0 0 1px var(--tfdc-accent);
+}
+
+.tukiflow-remove {
+	align-self: center;
+	width: 32px;
+	height: 32px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 0;
+	border-radius: var(--tf-radius-sm);
+	background: transparent;
+	color: #8c8f94;
+	cursor: pointer;
+	transition: background 0.12s, color 0.12s;
+	flex-shrink: 0;
+}
+
+.tukiflow-remove:hover {
+	background: #fef2f2;
+	color: #dc2626;
+}

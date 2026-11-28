@@ -1,0 +1,87 @@
+/* TukiFlow variation picker (TFDC_Variations::render_picker()). */
+.tfdc-variation-picker {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.75em 1em;
+}
+
+.tfdc-variation-picker__field {
+	display: flex;
+	flex: 0 1 12em;
+	flex-direction: column;
+	gap: 0.25em;
+	min-width: 8em;
+	margin: 0;
+}
+
+.tfdc-variation-picker__label {
+	font-size: 0.9em;
+	font-weight: 600;
+}
+
+.tfdc-variation-picker__select {
+	max-width: 100%;
+}
+
+.tfdc-variation-picker__notice {
+	flex: 1 1 100%;
+	margin: 0;
+	padding: 0.5em 0.75em;
+	border-left: 4px solid #b32d2e;
+	background: rgba(179, 45, 46, 0.06);
+}
+
+.tfdc-variation-picker__notice[hidden] {
+	display: none;
+}
+
+/* Landing pages and [tukiflow] pages: the product box above checkout. */
+.tfdc-landing-options {
+	margin: 0 0 2em;
+	padding: 1em;
+	border: 1px solid rgba(0, 0, 0, 0.12);
+	border-radius: 8px;
+}
+
+.tfdc-landing-options__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: 0.25em 1em;
+	margin: 0 0 0.75em;
+}
+
+.tfdc-landing-options__name {
+	margin: 0;
+	font-size: 1.1em;
+}
+
+.tfdc-landing-options__notice {
+	margin: 0.75em 0 0;
+	padding: 0.5em 0.75em;
+	border-left: 4px solid #b32d2e;
+	background: rgba(179, 45, 46, 0.06);
+}
+
+.tfdc-landing-options__notice[hidden] {
+	display: none;
+}
+
+.tfdc-landing-options.is-loading .tfdc-variation-picker {
+	opacity: 0.6;
+	pointer-events: none;
+}
+
+/* Landing pages: the selects show a combination that cannot be bought. */
+form.checkout.tfdc-choice-unavailable .woocommerce-checkout-review-order-table .cart_item {
+	opacity: 0.4;
+	text-decoration: line-through;
+}
+
+.tfdc-choice-unavailable__notice {
+	margin: 0 0 0.75em;
+	padding: 0.5em 0.75em;
+	border-left: 4px solid #b32d2e;
+	background: rgba(179, 45, 46, 0.06);
+}

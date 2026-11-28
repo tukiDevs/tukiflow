@@ -1,0 +1,410 @@
+/* TukiFlow page box: a full-width panel under the page content (1.4.0).
+ * Corners match the admin screens: 4px badges, 8px controls and inner panels, 12px cards. */
+.tfdc-lp {
+	--tfdc-lp-accent: #6f43df;
+	--tfdc-lp-ink: #1f1147;
+	--tfdc-lp-muted: #646970;
+	--tfdc-lp-line: #e3e0ec;
+	--tfdc-lp-tint: #f4f0fd;
+	color: #1d2327;
+}
+
+.tfdc-lp p {
+	margin: 0;
+}
+
+.tfdc-lp__muted {
+	color: var(--tfdc-lp-muted);
+	font-size: 13px;
+	line-height: 1.5;
+}
+
+/* Header: title and the on/off switch. */
+.tfdc-lp__head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	padding: 4px 0 16px;
+}
+
+.tfdc-lp__title {
+	color: var(--tfdc-lp-ink);
+	font-size: 15px;
+	font-weight: 600;
+}
+
+.tfdc-lp__switch {
+	position: relative;
+	flex: none;
+	display: inline-flex;
+	cursor: pointer;
+}
+
+.tfdc-lp__switch input {
+	position: absolute;
+	opacity: 0;
+	width: 1px;
+	height: 1px;
+	margin: 0;
+}
+
+.tfdc-lp__switch-ui {
+	position: relative;
+	width: 36px;
+	height: 20px;
+	border-radius: 999px;
+	background: #c3c4c7;
+	transition: background-color 0.15s ease;
+}
+
+.tfdc-lp__switch-ui::after {
+	content: "";
+	position: absolute;
+	top: 3px;
+	left: 3px;
+	width: 14px;
+	height: 14px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+	transition: transform 0.15s ease;
+}
+
+.tfdc-lp__switch input:checked + .tfdc-lp__switch-ui {
+	background: var(--tfdc-lp-accent);
+}
+
+.tfdc-lp__switch input:checked + .tfdc-lp__switch-ui::after {
+	transform: translateX(16px);
+}
+
+.tfdc-lp__switch input:focus-visible + .tfdc-lp__switch-ui {
+	outline: 2px solid var(--tfdc-lp-accent);
+	outline-offset: 2px;
+}
+
+/* Everything below the switch is hidden while the page doesn't sell. */
+.tfdc-lp.is-off .tfdc-lp__body {
+	display: none;
+}
+
+/* Sections: label column and fields column. */
+.tfdc-lp__section {
+	display: grid;
+	grid-template-columns: minmax(160px, 220px) minmax(0, 1fr);
+	gap: 24px;
+	padding: 20px 0;
+	border-top: 1px solid var(--tfdc-lp-line);
+}
+
+.tfdc-lp__label h3 {
+	margin: 0 0 4px;
+	color: var(--tfdc-lp-ink);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.tfdc-lp__fields {
+	min-width: 0;
+}
+
+.tfdc-lp__row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px 16px;
+	align-items: flex-end;
+}
+
+.tfdc-lp__field {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	min-width: 0;
+}
+
+.tfdc-lp__field[hidden] {
+	display: none;
+}
+
+.tfdc-lp__field > label:not(.tfdc-lp__check) {
+	font-weight: 600;
+}
+
+.tfdc-lp__field--product {
+	flex: 2 1 280px;
+}
+
+.tfdc-lp__row .tfdc-variation-field {
+	flex: 1 1 200px;
+}
+
+.tfdc-lp__field--qty {
+	flex: 0 0 96px;
+}
+
+.tfdc-lp__field--coupon {
+	max-width: 420px;
+}
+
+.tfdc-lp__field select,
+.tfdc-lp__field input[type="number"] {
+	width: 100%;
+	max-width: none;
+	min-height: 40px;
+}
+
+.tfdc-lp__hint {
+	margin-top: 8px !important;
+	color: var(--tfdc-lp-muted);
+	font-size: 12px;
+}
+
+.tfdc-lp__hint[hidden] {
+	display: none;
+}
+
+/* Pro rows: a link with a PRO pill that opens one line and a button. */
+.tfdc-lp__pro {
+	margin-top: 14px;
+}
+
+.tfdc-lp__pro summary {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--tfdc-lp-accent);
+	font-weight: 600;
+	cursor: pointer;
+	list-style: none;
+}
+
+.tfdc-lp__pro summary::-webkit-details-marker {
+	display: none;
+}
+
+.tfdc-lp__badge {
+	padding: 1px 6px;
+	border-radius: 4px;
+	background: var(--tfdc-lp-accent);
+	color: #fff;
+	font-size: 10px;
+	font-weight: 700;
+	letter-spacing: 0.04em;
+}
+
+.tfdc-lp__pro-panel {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 10px 16px;
+	margin-top: 10px;
+	padding: 12px 14px;
+	border-radius: 8px;
+	background: var(--tfdc-lp-tint);
+}
+
+.tfdc-lp__pro-panel p {
+	flex: 1 1 240px;
+}
+
+.tfdc-lp__section .tfdc-lp__fields > .tfdc-lp__pro:first-child {
+	margin-top: 0;
+}
+
+.tfdc-lp__foot {
+	padding-top: 16px;
+	border-top: 1px solid var(--tfdc-lp-line);
+	color: var(--tfdc-lp-muted);
+	font-size: 12px;
+}
+
+/* Narrow screens, or a site that moves the box to the sidebar. */
+@media (max-width: 782px) {
+	.tfdc-lp__section {
+		grid-template-columns: minmax(0, 1fr);
+		gap: 12px;
+	}
+}
+
+#side-sortables .tfdc-lp__section,
+.edit-post-meta-boxes-area.is-side .tfdc-lp__section,
+.interface-complementary-area .tfdc-lp__section {
+	grid-template-columns: minmax(0, 1fr);
+	gap: 12px;
+}
+
+.tfdc-lp__pro-panel .button,
+.tfdc-lp__pro-panel .button:hover,
+.tfdc-lp__pro-panel .button:focus {
+	border-color: var(--tfdc-lp-accent);
+	background: var(--tfdc-lp-accent);
+	color: #fff;
+}
+
+.tfdc-lp__pro-panel .button:hover {
+	filter: brightness(0.92);
+}
+
+/* Selected product summary. */
+.tfdc-lp__summary:empty {
+	display: none;
+}
+
+.tfdc-lp__summary {
+	margin-top: 14px;
+	transition: opacity 0.15s ease;
+}
+
+.tfdc-lp__summary.is-loading {
+	opacity: 0.5;
+}
+
+.tfdc-lp__summary-card {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	padding: 12px;
+	border: 1px solid var(--tfdc-lp-line);
+	border-radius: 12px;
+	background: #fff;
+}
+
+.tfdc-lp__summary-media {
+	flex: none;
+	width: 64px;
+	height: 64px;
+	overflow: hidden;
+	border-radius: 8px;
+	background: #f6f7f7;
+}
+
+.tfdc-lp__summary-media img {
+	display: block;
+	width: 64px;
+	height: 64px;
+	object-fit: cover;
+}
+
+.tfdc-lp__summary-body {
+	flex: 1 1 auto;
+	min-width: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 3px;
+}
+
+.tfdc-lp__summary-title {
+	color: var(--tfdc-lp-ink);
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.tfdc-lp__summary-price {
+	font-weight: 600;
+}
+
+.tfdc-lp__summary-price del {
+	color: var(--tfdc-lp-muted);
+	font-weight: 400;
+}
+
+.tfdc-lp__summary-price ins {
+	text-decoration: none;
+}
+
+.tfdc-lp__summary-meta {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 12px;
+	color: var(--tfdc-lp-muted);
+	font-size: 12px;
+}
+
+.tfdc-lp__stock {
+	color: #007017;
+	font-weight: 600;
+}
+
+.tfdc-lp__stock.is-out {
+	color: #b32d2e;
+}
+
+.tfdc-lp__summary-links {
+	flex: none;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-end;
+	gap: 4px;
+}
+
+.tfdc-lp__summary-links a {
+	color: var(--tfdc-lp-accent);
+	font-weight: 600;
+	text-decoration: none;
+}
+
+@media (max-width: 600px) {
+	.tfdc-lp__summary-card {
+		flex-wrap: wrap;
+	}
+
+	.tfdc-lp__summary-links {
+		flex-direction: row;
+		gap: 16px;
+		width: 100%;
+	}
+}
+
+.tfdc-lp__status {
+	padding: 16px 0;
+	border-top: 1px solid var(--tfdc-lp-line);
+	color: var(--tfdc-lp-muted);
+}
+
+.tfdc-lp__status.is-error {
+	color: #b32d2e;
+}
+
+/* One look for every control in the box, add-on fields included. */
+.tfdc-lp input[type="text"],
+.tfdc-lp input[type="number"],
+.tfdc-lp input[type="date"],
+.tfdc-lp select,
+.tfdc-lp textarea {
+	min-height: 40px;
+	border-color: #8c8f94;
+	border-radius: 8px;
+}
+
+.tfdc-lp textarea {
+	min-height: 80px;
+}
+
+.tfdc-lp .select2-container .select2-selection--single,
+.tfdc-lp .select2-container .select2-selection--multiple {
+	border-radius: 8px;
+}
+
+/* A field stack for add-on sections: label above control, even gaps. */
+.tfdc-lp__stack {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+	max-width: 640px;
+}
+
+.tfdc-lp__stack[hidden] {
+	display: none;
+}
+
+.tfdc-lp__check {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	font-weight: 400;
+}
+
+.tfdc-lp__check input {
+	margin: 0;
+}

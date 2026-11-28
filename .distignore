@@ -1,0 +1,53 @@
+# Files/directories excluded from the distribution zip (WP.org / deployment)
+
+# Dev tooling
+.gitignore
+.distignore
+.editorconfig
+.eslintrc*
+.eslintignore
+.nvmrc
+.npmrc
+.babelrc*
+phpcs.xml*
+phpunit.xml*
+jest.config.*
+vite.config.*
+tailwind.config.*
+postcss.config.*
+package.json
+package-lock.json
+yarn.lock
+tsconfig*.json
+
+# Source files (build output lives in assets/)
+src/
+node_modules/
+
+# Claude / AI dev files
+.claude/
+.agents/
+CLAUDE.md
+AGENTS.md
+skills-lock.json
+task.md
+
+# Docs / internal
+docs/
+
+# WordPress.org directory assets are deployed separately to SVN /assets.
+.wordpress-org/
+
+# macOS junk
+.DS_Store
+*/.DS_Store
+
+# Build script / temp
+build-zip.sh
+quick-buy-quick-buy-php-*.md
+
+# Git
+.git/
+.github/
+
+postcss.config.cjs

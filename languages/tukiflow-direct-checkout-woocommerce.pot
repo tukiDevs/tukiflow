@@ -1,0 +1,1617 @@
+# Copyright (C) 2026 tukiDevs
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: TukiFlow Direct Checkout for WooCommerce 1.4.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/tukiflow-direct-checkout-woocommerce\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-23T06:33:17+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: tukiflow-direct-checkout-woocommerce\n"
+
+#. Plugin Name of the plugin
+#: tukiflow-direct-checkout-woocommerce.php
+msgid "TukiFlow Direct Checkout for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: tukiflow-direct-checkout-woocommerce.php
+msgid "https://tukidevs.com/tukiflow-direct-checkout-for-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: tukiflow-direct-checkout-woocommerce.php
+msgid "Add a Buy Now button and native checkout landing pages to WooCommerce, so shoppers move from product to checkout in fewer steps."
+msgstr ""
+
+#. Author of the plugin
+#: tukiflow-direct-checkout-woocommerce.php
+msgid "tukiDevs"
+msgstr ""
+
+#. Author URI of the plugin
+#: tukiflow-direct-checkout-woocommerce.php
+msgid "https://tukidevs.com"
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-base.php:28
+msgid "Invalid nonce."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-home.php:42
+#: includes/api/class-tfdc-endpoint-landing-pages.php:84
+#: includes/api/class-tfdc-endpoint-landing-pages.php:159
+#: includes/api/class-tfdc-endpoint-settings.php:41
+#: includes/class-tfdc-admin.php:601
+#: includes/class-tfdc-admin.php:684
+#: includes/class-tfdc-landing-checkout.php:607
+#: includes/class-tfdc-landing-checkout.php:713
+#: includes/class-tfdc-landing-checkout.php:732
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:79
+msgid "Landing page not found."
+msgstr ""
+
+#. translators: %s: original landing page title.
+#: includes/api/class-tfdc-endpoint-landing-pages.php:106
+#, php-format
+msgid "%s (copy)"
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:145
+#: assets/admin/index.js:5
+msgid "The landing page could not be moved to the trash."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:209
+#: includes/api/class-tfdc-endpoint-settings.php:76
+msgid "Invalid request body."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:221
+#: includes/class-tfdc-landing-checkout.php:1357
+msgid "Select a valid WooCommerce coupon."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:228
+msgid "Page title is required."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:275
+#: includes/api/class-tfdc-endpoint-landing-pages.php:281
+msgid "Select a product that is available for purchase."
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-landing-pages.php:298
+msgid "Complete your order"
+msgstr ""
+
+#: includes/api/class-tfdc-endpoint-settings.php:96
+#: assets/admin/index.js:1
+msgid "Some of these settings were changed somewhere else after you opened this page."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:143
+msgid "Turn on Buy Now"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:144
+msgid "Shoppers go from a product page straight to checkout."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:146
+msgid "Set up Buy Now"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:151
+msgid "Create a landing page"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:152
+msgid "Pick a product, and TukiFlow builds a page with checkout under it."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:154
+msgid "Create"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:159
+msgid "Publish it"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:160
+msgid "Review the draft in the editor, publish it, and share the link."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:162
+msgid "Open landing pages"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:181
+msgid "Buy Now is turned off"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:182
+msgid "Shoppers have to go through the cart to buy."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:183
+msgid "Turn it on"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:189
+msgid "Buy Now is off on shop pages"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:190
+msgid "Shoppers browsing your shop grid have to open each product first."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:191
+msgid "Show it on shop pages"
+msgstr ""
+
+#. translators: %s: landing page title.
+#: includes/class-tfdc-admin-home.php:204
+#, php-format
+msgid "“%s” sells a product that can’t be bought right now"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:207
+msgid "Shoppers see a notice instead of checkout. Restock the product or choose another one."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:208
+msgid "Edit page"
+msgstr ""
+
+#. translators: %s: landing page title.
+#: includes/class-tfdc-admin-home.php:219
+#, php-format
+msgid "“%s” is still a draft"
+msgstr ""
+
+#. translators: %s: time since the page was edited, e.g. "5 days".
+#: includes/class-tfdc-admin-home.php:224
+#, php-format
+msgid "Last edited %s ago. Shoppers can’t see it until you publish it."
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:227
+msgid "Review and publish"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:266
+#: includes/class-tfdc-product-settings.php:303
+#: assets/admin/index.js:5
+msgid "Off"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:269
+#: assets/admin/index.js:5
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:271
+msgid "shop pages"
+msgstr ""
+
+#: includes/class-tfdc-admin-home.php:274
+msgid "sticky bar"
+msgstr ""
+
+#. translators: %s: time since the page was edited, e.g. "2 days".
+#: includes/class-tfdc-admin-home.php:298
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:289
+#: assets/admin/index.js:1
+msgid "Home"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:293
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Landing pages"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:297
+#: includes/class-tfdc-buy-now.php:162
+#: includes/class-tfdc-customize-controls.php:177
+#: includes/class-tfdc-customizer.php:65
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Buy Now"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:301
+#: assets/admin/index.js:5
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:305
+#: includes/class-tfdc-admin.php:948
+#: assets/admin/index.js:5
+msgid "Settings"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:358
+#: includes/class-tfdc-admin.php:359
+#: includes/class-tfdc-admin.php:585
+#: includes/class-tfdc-loader.php:136
+#: includes/class-tfdc-loader.php:137
+#: includes/class-tfdc-loader.php:151
+#: includes/class-tfdc-product-settings.php:216
+#: assets/admin/index.js:1
+msgid "TukiFlow"
+msgstr ""
+
+#. translators: %s: admin screen name.
+#: includes/class-tfdc-admin.php:371
+#, php-format
+msgid "%s ‹ TukiFlow"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:416
+msgid "TukiFlow: admin build missing. Run `npm run build:admin` to generate assets/admin/."
+msgstr ""
+
+#: includes/class-tfdc-admin.php:481
+msgid "Docs"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:486
+msgid "Support"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:491
+msgid "Review us"
+msgstr ""
+
+#: includes/class-tfdc-admin.php:581
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-tfdc-buy-now.php:258
+msgid "Invalid product."
+msgstr ""
+
+#: includes/class-tfdc-buy-now.php:262
+msgid "Buy Now is disabled for this product."
+msgstr ""
+
+#: includes/class-tfdc-buy-now.php:338
+#: includes/class-tfdc-cart-service.php:45
+msgid "Unable to add this product to the cart."
+msgstr ""
+
+#: includes/class-tfdc-buy-now.php:339
+#: includes/class-tfdc-cart-service.php:96
+msgid "Please choose product options before buying now."
+msgstr ""
+
+#: includes/class-tfdc-cart-service.php:23
+msgid "The WooCommerce cart is unavailable."
+msgstr ""
+
+#: includes/class-tfdc-cart-service.php:74
+msgid "Please choose a valid quantity."
+msgstr ""
+
+#: includes/class-tfdc-cart-service.php:86
+msgid "This product is not available for purchase."
+msgstr ""
+
+#: includes/class-tfdc-cart-service.php:91
+msgid "The selected variation is invalid."
+msgstr ""
+
+#: includes/class-tfdc-cart-service.php:112
+msgid "This product could not be added to the cart."
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:137
+msgid "Text"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:138
+msgid "Background"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:139
+msgid "Border"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:142
+#: includes/class-tfdc-customize-controls.php:149
+msgid "Theme"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:143
+#: includes/class-tfdc-customize-controls.php:186
+msgid "Normal"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:144
+msgid "Medium"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:145
+msgid "Semi-bold"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:146
+msgid "Bold"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:150
+msgid "Fit"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:151
+msgid "Full"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:152
+#: includes/class-tfdc-customizer.php:93
+msgid "Custom"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:162
+msgid "Presets"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:167
+msgid "Solid, square corners"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:168
+msgid "Solid, soft corners"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:169
+msgid "Solid, round"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:170
+msgid "Outline, square corners"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:171
+msgid "Outline, soft corners"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:172
+msgid "Outline, round"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:185
+msgid "Colors"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:187
+msgid "Hover"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:192
+msgid "Reset"
+msgstr ""
+
+#. translators: %s: color name, e.g. Background.
+#: includes/class-tfdc-customize-controls.php:197
+#, php-format
+msgid "Reset %s colors"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:203
+msgid "on hover"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:211
+msgid "Font"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:216
+msgid "Size"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:224
+msgid "Weight"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:232
+msgid "Padding"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:234
+msgid "Top"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:235
+msgid "Right"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:236
+msgid "Bottom"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:237
+msgid "Left"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:245
+#: includes/class-tfdc-customize-controls.php:247
+msgid "Border width"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:255
+msgid "Border radius"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:257
+msgid "Top left corner"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:258
+msgid "Top right corner"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:259
+msgid "Bottom right corner"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:260
+msgid "Bottom left corner"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:268
+msgid "Width"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:269
+msgid "Button width"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:275
+msgid "e.g. 220px or 50%"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:276
+msgid "Custom width"
+msgstr ""
+
+#: includes/class-tfdc-customize-controls.php:301
+#: includes/class-tfdc-customize-controls.php:303
+msgid "Same value on all sides"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:72
+msgid "Product page"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:73
+msgid "The button next to Add to cart, also used in the sticky Buy Now bar."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:80
+msgid "Shop pages"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:81
+msgid "The button on product cards in your shop, category and tag pages."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:92
+msgid "Match my theme"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:100
+#: includes/class-tfdc-product-settings.php:311
+#: assets/admin/index.js:5
+msgid "Button text"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:101
+msgid "Used on every page. Products with their own button text keep it."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:112
+msgid "Style"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:113
+msgid "Applies to all Buy Now buttons."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:127
+msgid "Same style as the product page"
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:128
+msgid "Turn off to design this button separately."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:143
+msgid "Leave empty to keep your theme’s spacing."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:144
+msgid "Leave empty for the default (about 8px)."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:146
+msgid "Between Buy Now and Add to cart."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:147
+msgid "Between Buy Now and Add to cart on product cards."
+msgstr ""
+
+#: includes/class-tfdc-customizer.php:156
+msgid "Space from Add to cart"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:98
+msgid "TukiFlow Checkout"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:136
+msgid "Your landing page is ready. TukiFlow added the product photo and description above the checkout. Add your own pitch, such as benefits, reviews or a guarantee, then publish."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:159
+#: includes/class-tfdc-landing-checkout.php:250
+msgid "Search for a coupon..."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:160
+msgid "Coupons could not be loaded."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:161
+#: assets/admin/index.js:5
+msgid "No coupons found."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:162
+msgid "Searching coupons..."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:163
+msgid "Checkout block added at the end of the page. Move it to where checkout should appear."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:168
+msgid "Loading…"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:169
+msgid "The settings could not be loaded. Turn the switch off and on to try again."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:186
+msgid "Checkout on this page"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:190
+msgid "Enable checkout on this page"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:225
+#: assets/admin/index.js:5
+msgid "Products"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:225
+#: includes/class-tfdc-landing-checkout.php:339
+#: assets/admin/index.js:1
+msgid "Product"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:240
+#: includes/class-tfdc-landing-checkout.php:244
+#: assets/admin/index.js:1
+msgid "Coupon"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:279
+msgid "Quantity offers"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:284
+msgid "Add quantity offers"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:285
+msgid "Show \"Buy 1 · Buy 2, save 10% · Buy 3, save 15%\" cards above the checkout."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:293
+msgid "Checkout fields"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:298
+msgid "Shorten the checkout on this page"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:299
+msgid "Use the Quick COD form (name, phone, address), or hide, rename, reorder and require fields on this page only."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:307
+msgid "Order bump"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:312
+msgid "Add an order bump"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:313
+msgid "Offer an extra item at checkout with one tick."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:321
+msgid "The checkout shows where the [tukiflow] block is."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:345
+msgid "Search for a product..."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:358
+#: assets/admin/index.js:5
+msgid "Default option"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:360
+#: assets/admin/index.js:5
+msgid "Store default"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:368
+#: assets/admin/index.js:5
+msgid "Quantity"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:377
+msgid "Add another product"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:378
+msgid "Sell more than one product on this page."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:405
+#: assets/admin/index.js:1
+msgid "PRO"
+msgstr ""
+
+#. translators: %d: units in stock.
+#: includes/class-tfdc-landing-checkout.php:661
+#, php-format
+msgid "%d in stock"
+msgid_plural "%d in stock"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: product SKU.
+#: includes/class-tfdc-landing-checkout.php:682
+#, php-format
+msgid "SKU: %s"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:687
+#: assets/admin/index.js:1
+msgid "Not published"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:693
+msgid "Edit product"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:696
+msgid "View product"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1017
+msgid "This coupon could not be applied. You can continue checkout without the discount."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1052
+#: includes/class-tfdc-shortcode.php:129
+msgid "No product is selected for this page."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1056
+msgid "TukiFlow could not prepare the checkout cart for this page."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1361
+#: includes/class-tfdc-landing-checkout.php:1367
+#: includes/class-tfdc-landing-checkout.php:1371
+msgid "The selected coupon no longer exists or is unavailable."
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1376
+msgid "The selected coupon has expired. Choose another coupon."
+msgstr ""
+
+#. translators: %d: coupon post ID.
+#: includes/class-tfdc-landing-checkout.php:1408
+#, php-format
+msgid "Coupon #%d is unavailable."
+msgstr ""
+
+#. translators: %s: coupon expiry date.
+#: includes/class-tfdc-landing-checkout.php:1430
+#, php-format
+msgid "Expires %s"
+msgstr ""
+
+#: includes/class-tfdc-landing-checkout.php:1436
+msgid "Free shipping"
+msgstr ""
+
+#. translators: 1: coupon code, 2: coupon details.
+#: includes/class-tfdc-landing-checkout.php:1443
+#, php-format
+msgid "%1$s — %2$s"
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:90
+msgid "None of this product’s options can be bought right now."
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:187
+msgid "Your order doesn’t match the options you selected. Please choose an available option and try again."
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:247
+msgid "Your choice could not be updated. Please try again."
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:248
+msgid "Choose an available option to place your order."
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:263
+msgid "Your session has expired. Please reload the page and try again."
+msgstr ""
+
+#: includes/class-tfdc-landing-variations.php:269
+msgid "This checkout page is no longer available."
+msgstr ""
+
+#: includes/class-tfdc-loader.php:180
+msgid "Turn on WooCommerce"
+msgstr ""
+
+#: includes/class-tfdc-loader.php:193
+msgid "Install WooCommerce"
+msgstr ""
+
+#: includes/class-tfdc-loader.php:198
+msgid "WooCommerce is turned off, so TukiFlow is paused."
+msgstr ""
+
+#: includes/class-tfdc-loader.php:199
+msgid "Turn it back on and your Buy Now buttons and landing pages work again."
+msgstr ""
+
+#: includes/class-tfdc-loader.php:201
+msgid "TukiFlow runs on WooCommerce."
+msgstr ""
+
+#: includes/class-tfdc-loader.php:202
+msgid "Install WooCommerce and your Buy Now buttons and landing pages work again."
+msgstr ""
+
+#: includes/class-tfdc-loader.php:204
+msgid "Your settings are still here."
+msgstr ""
+
+#. translators: %s: product name.
+#: includes/class-tfdc-product-settings.php:156
+#, php-format
+msgid "Create a landing page for “%s”"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:157
+#: includes/class-tfdc-product-settings.php:355
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Create landing page"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:259
+msgid "Hide Buy Now"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:260
+msgid "Hide the TukiFlow Buy Now button for this product."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:270
+#: assets/admin/index.js:5
+msgid "Hide Add to cart"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:271
+msgid "Hide WooCommerce's Add to cart button on the single product page for this product."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:281
+msgid "Default quantity"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:282
+msgid "Used as the initial quantity on the product page and when Buy Now runs without a quantity field."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:296
+msgid "Skip the cart"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:297
+msgid "Add to cart goes straight to checkout for this product. \"Use the store setting\" follows TukiFlow → Buy Now."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:301
+msgid "Use the store setting"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:302
+msgid "On"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:312
+msgid "Overrides the global Buy Now text for this product only."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:353
+#: assets/admin/index.js:1
+msgid "Landing page"
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:356
+msgid "Makes a draft page that sells this product with WooCommerce checkout under it."
+msgstr ""
+
+#: includes/class-tfdc-product-settings.php:358
+msgid "Publish this product, in stock and with a price, to create a landing page for it."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:114
+msgid "The TukiFlow checkout shows here when the page is viewed on your store."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:158
+msgid "TukiFlow could not prepare the checkout cart for this product."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:222
+msgid "TukiFlow could not load the checkout form because the selected product does not exist."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:226
+msgid "TukiFlow could not load the checkout form because this product is not purchasable."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:230
+msgid "TukiFlow could not load the checkout form because this product is currently out of stock."
+msgstr ""
+
+#: includes/class-tfdc-shortcode.php:233
+msgid "TukiFlow could not load the checkout form for this product."
+msgstr ""
+
+#: includes/class-tfdc-variations.php:34
+msgid "This combination is not available. Please choose different options."
+msgstr ""
+
+#: includes/class-tfdc-variations.php:140
+#: includes/class-tfdc-variations.php:161
+msgid "The selected option is not available."
+msgstr ""
+
+#: includes/tfdc-pro-functions.php:146
+#: assets/admin/index.js:1
+msgid "Activate your licence"
+msgstr ""
+
+#: includes/tfdc-pro-functions.php:152
+#: assets/admin/index.js:1
+msgid "Activate TukiFlow Pro"
+msgstr ""
+
+#: includes/tfdc-pro-functions.php:159
+#: assets/admin/index.js:1
+msgid "See Pro plans"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Activate"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Upgrade"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Close"
+msgstr ""
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Pro plan"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Pro installed"
+msgstr ""
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Free plan"
+msgstr ""
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Help"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Sell your product from a page built for it"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Pick a product and TukiFlow makes a page with your product and WooCommerce checkout together. Shoppers pay without visiting the cart."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Create your first landing page"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Checkout"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Get set up"
+msgstr ""
+
+#: assets/admin/index.js:1
+#: assets/admin/index.js:5
+msgid "Dismiss"
+msgstr ""
+
+#. translators: 1: completed steps, 2: total steps.
+#: assets/admin/index.js:1
+#, js-format
+msgid "%1$d of %2$d done"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "(done)"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Worth a look"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Based on your store today"
+msgstr ""
+
+#. translators: %s: suggestion title.
+#: assets/admin/index.js:1
+#, js-format
+msgid "Dismiss: %s"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Nothing needs your attention right now."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Recent landing pages"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "All landing pages"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "(no title)"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Orders from TukiFlow"
+msgstr ""
+
+#. translators: %d: number of paid orders.
+#: assets/admin/index.js:1
+#, js-format
+msgid "%d order"
+msgid_plural "%d orders"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: revenue, 2: number of days.
+#: assets/admin/index.js:1
+#, js-format
+msgid "%1$s in the last %2$d days"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "See which page sells best →"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "TukiFlow Pro breaks these orders down by landing page and Buy Now product, with views, checkouts started and conversion."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "All"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Published"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "No landing pages yet"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "A landing page puts one product and WooCommerce checkout on the same page, ready to link from ads, emails or social posts."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Search failed. Please try again."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Details"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Progress"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "The Buy Now button was changed in the Customizer after you opened this page."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Choose which version to keep."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Use the latest values"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Saving…"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Keep my changes"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Unsaved changes"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "You have unsaved changes."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Discard"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Save changes"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Settings saved."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Your settings could not be saved. Please try again."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Using your own colors and shape"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Using the same look as your theme’s buttons"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Want to change it? Open the Customizer and watch the button update on your store as you edit."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Customize on a product page"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Customize on the shop page"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Save your changes first so the Customizer shows them."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "TukiFlow Pro is active on this site."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "TukiFlow Pro is installed. Activate your licence to turn on its features."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "TukiFlow Pro is installed but not active."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Upgrade to TukiFlow Pro for multi-product landing pages, order bumps, quantity offers, short checkout, analytics, popup checkout, incomplete checkout recovery and fake order protection."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Know which pages sell"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "TukiFlow Pro shows views, checkouts started, paid orders and revenue for every landing page and Buy Now product."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Everything you set up in the free plugin keeps working."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Welcome to TukiFlow. Let’s get your first product selling."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "What’s happening with your landing pages and Buy Now."
+msgstr ""
+
+#. translators: %d: number of published landing pages.
+#: assets/admin/index.js:1
+#, js-format
+msgid "%d published"
+msgid_plural "%d published"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of unpublished landing pages.
+#: assets/admin/index.js:1
+#, js-format
+msgid "%d not published"
+msgid_plural "%d not published"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/index.js:1
+msgid "Change where it shows"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Landing pages could not be loaded."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Pages that sell with WooCommerce checkout. Link to them from ads, emails and social posts."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Filter by status"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Search landing pages"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Status"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Updated"
+msgstr ""
+
+#. translators: 1: quantity, 2: number of other products.
+#: assets/admin/index.js:1
+#, js-format
+msgid "Qty %1$d · %2$d more product"
+msgid_plural "Qty %1$d · %2$d more products"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: quantity.
+#: assets/admin/index.js:1
+#, js-format
+msgid "Qty %d"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Shortcode page"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Edit"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "View"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Preview"
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Copying failed. Select the text and copy it instead."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Link copied."
+msgstr ""
+
+#: assets/admin/index.js:1
+msgid "Copy link"
+msgstr ""
+
+#. translators: %s: landing page title.
+#: assets/admin/index.js:3
+#, js-format
+msgid "“%s” duplicated as a draft."
+msgstr ""
+
+#: assets/admin/index.js:3
+msgid "The landing page could not be duplicated."
+msgstr ""
+
+#: assets/admin/index.js:3
+msgid "Duplicate"
+msgstr ""
+
+#. translators: %s: landing page title.
+#: assets/admin/index.js:5
+#, js-format
+msgid "“%s” moved to the trash."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Confirm trash"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Keep"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Trash"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "No product in the shortcode"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "No product"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "No landing pages match"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Try another status or search term."
+msgstr ""
+
+#. translators: %d: number of landing pages.
+#: assets/admin/index.js:5
+#, js-format
+msgid "%d landing page"
+msgid_plural "%d landing pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/admin/index.js:5
+msgid "Previous"
+msgstr ""
+
+#. translators: 1: current page number, 2: total pages.
+#: assets/admin/index.js:5
+#, js-format
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Next"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "For products with options such as size, shoppers choose on the page. You can change the product later in the page editor."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "TukiFlow creates a draft page with your product and WooCommerce checkout, then opens it in the editor."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Cancel"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Which products should this page offer?"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Which product is this page for?"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Search products"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Search by name or SKU"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Searching…"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "No matching products in stock."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Selected products"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Selected product"
+msgstr ""
+
+#. translators: %s: product name.
+#: assets/admin/index.js:5
+#, js-format
+msgid "Remove %s"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "+ Add another product"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Sell several products on one page and let shoppers choose what goes in their order."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Page details"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Page title"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Page address"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Coupon (optional)"
+msgstr ""
+
+#. translators: %s: coupon code.
+#: assets/admin/index.js:5
+#, js-format
+msgid "Remove coupon %s"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Search coupons"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Applied automatically when the page loads, if the cart qualifies."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "+ Add an order bump"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Offer one extra product at checkout that shoppers add with a tick."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Summary"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "The page is saved as a draft, so you can review it before publishing."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Back"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Choose a product to continue."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Continue"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "The landing page could not be created. Please try again."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Enter a page title."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Creating…"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Create draft page"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "A button that takes shoppers straight to checkout from product and shop pages."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Where Buy Now shows"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Shows Buy Now next to Add to cart on every product page."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Shop and category pages"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Adds Buy Now to product cards in your shop grid."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Sticky Buy Now bar"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Keeps Buy Now in reach after shoppers scroll past the product form."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Phones only"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Phones and computers"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "What happens on click"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Empty the cart first"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Shoppers check out with only this product. Turn off to keep other items in the cart."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Only Buy Now shows wherever it appears."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Add to cart"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Add to cart goes straight to checkout"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "WooCommerce’s Add to cart button skips the cart page and opens checkout, on product and shop pages. You can change this for one product in its TukiFlow tab."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Buy Now and Add to cart now both go to checkout. You can keep both, hide Add to cart, or turn Buy Now off."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Add to cart now goes to checkout."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Button"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Position"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "After Add to cart"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Before Add to cart"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Button design"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Checkouts and paid orders from TukiFlow."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Store-wide options for TukiFlow."
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Plan"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Manage licence"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Data"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Remove TukiFlow data when the plugin is deleted"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "Deletes TukiFlow settings and page options. Your pages, products and orders are never deleted."
+msgstr ""
+
+#. translators: %s: plugin version number.
+#: assets/admin/index.js:5
+#, js-format
+msgid "TukiFlow version %s"
+msgstr ""
+
+#. translators: %d: number of paid orders, e.g. 25.
+#: assets/admin/index.js:5
+#, js-format
+msgid "%d paid orders came through TukiFlow. Nice work!"
+msgstr ""
+
+#: assets/admin/index.js:5
+msgid "TukiFlow Pro shows which pages and buttons bring them in, and adds order bumps and multi-product pages to grow each order."
+msgstr ""
