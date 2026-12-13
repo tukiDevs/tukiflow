@@ -1,12 +1,12 @@
 === TukiFlow – Buy Now Button, Direct Checkout & One Page Checkout for WooCommerce ===
 Contributors: tukidevs
-Tags: buy now button, direct checkout, skip cart, sticky add to cart, auto apply coupon
+Tags: buy now button, direct checkout, one page checkout, skip cart, sticky add to cart
 Requires at least: 6.6
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.4.2
+Stable tag: 1.4.3
 WC requires at least: 7.0
-WC tested up to: 11.3.0
+WC tested up to: 11.3.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -16,53 +16,68 @@ Add a Buy Now button that skips the cart, one page checkout landing pages, a sti
 
 **TukiFlow takes the extra steps out of buying.** A normal WooCommerce order goes product page → cart → checkout. With TukiFlow, shoppers skip the cart with a **Buy Now button**, or buy from a **one page checkout landing page** that shows the product and the checkout together.
 
+https://www.youtube.com/watch?v=OpzuzbwGrjk
+
 Payment, shipping, tax and orders stay with WooCommerce. TukiFlow only removes the steps in between, so your gateways, shipping rules and order emails work as they do today. No page builder needed.
+
+[Documentation](https://tukidevs.com/docs/tukiflow/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=tukiflow_readme&utm_content=docs) | [Video tutorials](https://www.youtube.com/playlist?list=PLC5AWv1O-0EE) | [Support](https://wordpress.org/support/plugin/tukiflow-direct-checkout-woocommerce/)
 
 = Skip the cart: direct checkout for WooCommerce =
 
 * **Buy Now button** next to Add to cart. One click sends the shopper straight to checkout with the chosen size, color and quantity.
-* **Skip cart for Add to cart too:** turn on direct checkout so Add to cart goes straight to checkout, store-wide or for single products.
+* **Skip cart for Add to cart too:** turn on direct checkout to redirect Add to cart to checkout, store-wide or for single products.
 * Keep the shopper's cart, or empty it first so they check out with only this product.
 * Runs WooCommerce's own add-to-cart checks, so stock limits and other plugins' rules still apply.
+
+[How to add the button and skip the cart](https://youtu.be/nHXjxMlZ8L4)
 
 = Buy Now button on product pages and shop cards =
 
 * Buy Now on single product pages and on shop, category and tag product cards, related products and product blocks.
 * Variable products on shop pages open the product with its options ready to pick.
 * Place it before or after Add to cart, and set your own button text.
-* **Matches your theme** out of the box, on classic and block themes. Or design it in **Appearance → Customize → Buy Now** with a live preview: presets, colors, hover colors, font, padding, corners and width, with separate designs for product pages and shop pages.
+* **Matches your theme** out of the box, on classic and block themes. Or make a custom button in **Appearance → Customize → Buy Now** with a live preview: presets, colors, hover colors, font, padding, corners and width, with separate designs for product pages and shop pages.
 
 = One page checkout landing pages for a single product =
 
-Put one product and the WooCommerce checkout on the same page, ready to link from ads, emails and social posts.
+Put one product and its checkout on the same page, ready to link from ads, emails and social posts.
 
 * Create one in two steps: pick the product, then name the page. Or click **Create landing page** right from the product screen.
 * The page starts with the product photo and description above the checkout. Add your own text and images like any other page.
-* **Sell variable products:** shoppers pick size and color on the landing page.
-* Works on any page: turn on checkout in the page editor's TukiFlow box, or use the `[tukiflow]` shortcode.
-* Find, filter, copy the link, duplicate or trash landing pages from one list.
-* Landing pages are never cached, so every shopper gets their own cart.
+* **Sell variable products:** shoppers pick size and color on the same page.
+* Works on any page: turn on checkout in the page editor's TukiFlow box, or use the `[tukiflow]` checkout shortcode.
+* Copy the checkout page link and share it on WhatsApp, Facebook or Instagram. Find, filter, duplicate or trash your pages from one list.
+* These pages are never cached, so every shopper gets their own cart.
+
+[How to create a single product landing page](https://youtu.be/-mqi4pcv3zU)
+
+[How to add a checkout to any page with a shortcode](https://youtu.be/ZWsCpxtB5h0)
 
 = Coupons applied automatically =
 
 * Pick a WooCommerce coupon for a landing page and it's applied as soon as the shopper opens the page, if the cart qualifies.
 * The coupon is removed again when the shopper leaves the page, so the discount stays with that offer.
-* **Checkout links (coming soon):** copy a link (product + quantity + coupon) or a QR code to share on WhatsApp, Facebook, Instagram or in print.
+
+[How to auto-apply a coupon](https://youtu.be/z0Ntix2Upvs)
 
 = Sticky add to cart bar =
 
 * A sticky Buy Now bar with the product name and price stays on screen after shoppers scroll past the product form.
-* Show it on phones only, or on phones and computers.
+* Show it on mobile only, or on phones and computers.
 * Uses the selected options and quantity, and follows your button design.
+
+[How to add a sticky add to cart bar](https://youtu.be/pKKy03mvOR8)
 
 = Different settings for every product =
 
 From the TukiFlow tab in the WooCommerce product editor:
 
-* Hide the Add to cart button for one product, or turn Buy Now off.
+* Hide or remove the Add to cart button for one product, or turn Buy Now off.
 * Change the Buy Now button text for one product ("Order now", "Get yours").
 * Set a starting quantity, for products sold in pairs or packs.
 * Skip the cart for one product only.
+
+[How to hide or change the button for one product](https://youtu.be/t71TWc30S04)
 
 = See what TukiFlow brings in =
 
@@ -76,20 +91,21 @@ The TukiFlow Home screen shows the **orders and revenue that came through Buy No
 * Translation ready and right-to-left ready.
 * Choose whether TukiFlow's settings are kept or removed when you delete the plugin. Your pages, products and orders are never deleted.
 
-= TukiFlow Pro =
+= Pro features =
 
-TukiFlow is complete on its own. [TukiFlow Pro](https://tukidevs.com/tukiflow-pricing/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=tukiflow_readme) is a separate add-on for stores that want more from every order:
+[TukiFlow Pro](https://tukidevs.com/tukiflow-pricing/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=tukiflow_readme) gives you more ways to sell from every page:
 
-* **Landing pages with several products:** shoppers tick what they want and change quantities on the page.
-* **Order bump:** offer one more product with a checkbox at checkout.
+* **Multi-product landing pages:** shoppers tick what they want and change quantities on one page. [See how](https://youtu.be/ZN3w12x5dDQ)
+* **Order bump:** offer a one-tick upsell at checkout, at full price, a percentage off or a special price. [See how](https://youtu.be/kl7DDAob3SM)
 * **Page discounts:** create a discount right from the landing page, and limit it to that page if you like.
-* **Popup checkout:** Buy Now opens the checkout in a popup or a side panel on the same page.
-* **Recover unfinished checkouts:** see shoppers who typed a phone number or email but didn't order, reach them by call, WhatsApp or email with a link that refills their cart, create the order for them, and track recovered sales.
-* **Sales reports:** views, orders, revenue and conversion for every landing page and Buy Now button.
-* **Quantity offers:** "Buy 2, save 10%" cards on landing pages.
-* **Short checkout:** hide, rename and reorder checkout fields on a landing page, or use the Quick COD form with just name, phone and address.
-* **Thank-you page offer (coming soon):** a next-order coupon, or add a product to the same cash on delivery order in one tap.
-* **Fake order protection:** phone checks, repeat-order limits and a block list.
+* **Quantity discounts:** "Buy 2, save 10%" cards on single-product landing pages. [See how](https://youtu.be/ZA3l_FgAWsA)
+* **Popup checkout:** Buy Now opens the checkout in a popup or a side panel on the same page. [See how](https://youtu.be/qLLMIOHQslY)
+* **Abandoned cart recovery:** see incomplete checkouts where the shopper typed a phone number or email, reach them by call, WhatsApp or email with a link that refills their cart, create the order for them, and track recovered sales. [See how](https://youtu.be/eH12MTN6hQw)
+* **Sales analytics:** views, orders, revenue and conversion for every landing page and Buy Now button, with traffic sources, CSV export and a weekly email. [See how](https://youtu.be/lWCs5393SVQ)
+* **Short checkout:** hide, rename and reorder checkout fields, or use the Quick COD order form with just name, phone and address. [See how](https://youtu.be/WwLsqazabtg)
+* **Fake order protection:** phone number checks, repeat-order limits and a block list for cash on delivery stores. [See how](https://youtu.be/q501ifXgGhs)
+
+[How to install TukiFlow Pro](https://youtu.be/U8mgizm6Evw)
 
 == Installation ==
 
@@ -99,13 +115,15 @@ TukiFlow is complete on its own. [TukiFlow Pro](https://tukidevs.com/tukiflow-pr
 4. To change the button's look, open **Appearance → Customize → Buy Now**.
 5. Go to **TukiFlow → Landing pages** to create a one page checkout landing page, or click **Create landing page** on any product.
 
+[How to set up TukiFlow, step by step](https://youtu.be/8hfjVzB2xz8)
+
 == Frequently Asked Questions ==
 
 = How do I skip the cart and go straight to checkout in WooCommerce? =
-Install TukiFlow. A Buy Now button appears next to Add to cart and takes shoppers straight to checkout. To make Add to cart skip the cart too, turn on direct checkout on **TukiFlow → Buy Now**, or for one product in its TukiFlow tab.
+Install TukiFlow. A Buy Now button appears next to Add to cart and takes shoppers straight to checkout. To redirect Add to cart to checkout too, turn on direct checkout on **TukiFlow → Buy Now**, or for one product in its TukiFlow tab.
 
 = Is this a free one page checkout for WooCommerce? =
-Yes. TukiFlow's landing pages put one product and the WooCommerce checkout on the same page, for free. Shoppers buy without visiting a product page or a cart. Several products on one page is part of TukiFlow Pro.
+Yes. TukiFlow's landing pages put one product and the WooCommerce checkout on the same page, for free. Shoppers buy without visiting a product page or a cart.
 
 = How do I add a Buy Now button to WooCommerce? =
 Install and activate TukiFlow. The Buy Now button shows on product pages and shop pages right away. Change its text, position and design on **TukiFlow → Buy Now** and in the Customizer.
@@ -125,21 +143,34 @@ Yes. The selected size, color and quantity go to checkout. On shop pages, Buy No
 = Does it work with the Checkout block, my payment gateway and caching plugins? =
 Yes. Buy Now works with the classic checkout and the Checkout block, and with any WooCommerce payment gateway, including cash on delivery. Landing pages always show WooCommerce's classic checkout form, even when your store's checkout page uses the Checkout block. Landing pages tell caching plugins not to cache them. If your host caches pages at the server or CDN level, make sure it respects no-cache headers, or exclude your landing pages there.
 
+= Can I use TukiFlow for cash on delivery orders? =
+Yes. Cash on delivery works on Buy Now and landing page orders like any other WooCommerce payment method. TukiFlow adds no payment method of its own.
+
 = Does TukiFlow replace the WooCommerce checkout? =
 No. TukiFlow prepares the cart and opens WooCommerce's own checkout. Payment, shipping, tax and order creation stay with WooCommerce.
 
+= Can I sell several products on one page? =
+Yes, with TukiFlow Pro. The free plugin sells one product per landing page, with its sizes and colors.
+
 = How is TukiFlow different from a funnel builder? =
-Funnel builders replace your checkout and usually need a page builder. TukiFlow keeps WooCommerce's own checkout and works with the WordPress editor, so there's less to set up and less that can clash with your other plugins.
+Funnel builders usually replace your checkout with their own templates. TukiFlow keeps WooCommerce's own checkout and works with the WordPress editor, so there's less to set up and less that can clash with your other plugins.
+
+= Where can I get help? =
+Ask in the [WordPress.org support forum](https://wordpress.org/support/plugin/tukiflow-direct-checkout-woocommerce/), or read the [documentation](https://tukidevs.com/docs/tukiflow/?utm_source=wordpress.org&utm_medium=referral&utm_campaign=tukiflow_readme&utm_content=faq).
 
 == External services ==
 
-TukiFlow uses the Freemius SDK (Freemius, Inc.) for an optional opt-in. Nothing is sent unless an administrator clicks "Allow & Continue" on the opt-in screen after activation; choosing "Skip" sends nothing, and TukiFlow works the same either way.
+TukiFlow uses the Freemius SDK (Freemius, Inc.) for an optional opt-in and for the Upgrade screen. Opt-in data is sent only if an administrator clicks "Allow & Continue" on the opt-in screen after activation; choosing "Skip" sends none of it, and TukiFlow works the same either way. Opening the Upgrade screen loads the current plans and prices from Freemius.
 
 If you opt in, Freemius receives your name and email address, your site URL and title, your WordPress, PHP and plugin versions, your site language, and the list of installed plugins and themes. If you submit the optional feedback form when deactivating TukiFlow, your answer is sent too. You can opt out later from the TukiFlow row on the Plugins screen.
 
 Freemius [Terms of Service](https://freemius.com/terms/) and [Privacy Policy](https://freemius.com/privacy/).
 
 Buy Now buttons, landing pages and checkout run entirely on your own site. TukiFlow sends no shopper or order data to any outside service.
+
+== Source code ==
+
+The admin screens are built with React. The compiled files in `assets/admin/` are built from `src/admin/` in the public repository [github.com/tukiDevs/tukiflow](https://github.com/tukiDevs/tukiflow), which has the code of every release. To rebuild: `npm install`, then `npm run build`. PHP libraries: `composer install --no-dev`.
 
 == Screenshots ==
 
@@ -153,6 +184,10 @@ Buy Now buttons, landing pages and checkout run entirely on your own site. TukiF
 8. The TukiFlow Home screen with the orders and revenue that came through Buy Now and landing pages.
 
 == Changelog ==
+
+= 1.4.3 (Dec 14, 2026) =
+
+* **Improvement:** Compatible with WordPress 7.2.
 
 = 1.4.2 (Nov 23, 2026) =
 

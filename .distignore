@@ -46,8 +46,12 @@ docs/
 build-zip.sh
 quick-buy-quick-buy-php-*.md
 
-# Git
+# Git and the public GitHub repo (docs/public-repo.md)
 .git/
 .github/
+.gitattributes
+.public/
+README.md
+LICENSE
 
 postcss.config.cjs

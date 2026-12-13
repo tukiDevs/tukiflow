@@ -1,6 +1,6 @@
 {
 	"name": "tukiflow-direct-checkout-woocommerce",
-	"version": "1.4.2",
+	"version": "1.4.3",
 	"description": "TukiFlow Direct Checkout for WooCommerce",
 	"private": true,
 	"type": "module",

@@ -47,10 +47,7 @@ coverage/
 *.bak
 *.orig
 
-# Local-only AI and project docs
+# Local agent settings
 .agents/
 .claude/
-AGENTS.md
-CLAUDE.md
 skills-lock.json
-docs/

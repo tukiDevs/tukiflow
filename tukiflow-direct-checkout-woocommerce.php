@@ -3,7 +3,7 @@
  * Plugin Name: TukiFlow Direct Checkout for WooCommerce
  * Plugin URI:  https://tukidevs.com/tukiflow-direct-checkout-for-woocommerce/
  * Description: Add a Buy Now button and native checkout landing pages to WooCommerce, so shoppers move from product to checkout in fewer steps.
- * Version:     1.4.2
+ * Version:     1.4.3
  * Author:      tukiDevs
  * Author URI:  https://tukidevs.com
  * Text Domain: tukiflow-direct-checkout-woocommerce
@@ -12,7 +12,7 @@
  * Requires at least: 6.6
  * Requires PHP: 7.4
  * WC requires at least: 7.0
- * WC tested up to: 11.3.0
+ * WC tested up to: 11.3.2
  * License: GPL v2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  */
@@ -76,7 +76,7 @@ if ( ! function_exists( 'tfdc_fs' ) ) {
 	do_action( 'tfdc_fs_loaded' );
 }
 // Plugin constants.
-define( 'TFDC_VER', '1.4.2' );
+define( 'TFDC_VER', '1.4.3' );
 define( 'TFDC_FILE', __FILE__ );
 define( 'TFDC_DIR', plugin_dir_path( __FILE__ ) );
 define( 'TFDC_URL', plugin_dir_url( __FILE__ ) );
